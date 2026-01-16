@@ -3,12 +3,6 @@
 CodeSavanna+ is a **Java console application** that manages a zoo using **CSV files** as its data source.  
 The system supports **Admin** and **Client** roles, offering statistics, rankings, sponsorship simulation, and a mini-game.
 
----
-
-## Repository Name
-code-savanna-plus-zoo-management
-
----
 
 ## Features
 
